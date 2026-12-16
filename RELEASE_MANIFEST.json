@@ -1,0 +1,11 @@
+{
+  "tag": "v1.0",
+  "assets": [
+    {
+      "file": "dynscale_ms_model.pth",
+      "run": "dynscale_ms",
+      "sha256": "71f4b51f06266ddde2e7fda566b77c754c6bb92846e9de50c5f0eedf29493103",
+      "bytes": 57833574
+    }
+  ]
+}
