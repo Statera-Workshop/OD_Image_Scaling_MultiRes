@@ -1,0 +1,56 @@
+{
+  "model": "dynscale_ms_s785",
+  "group": "OPT",
+  "stage": "S-train",
+  "metric": "mAP50@608",
+  "value": 0.5262626560056589,
+  "baseline": 0.0,
+  "criteria": {
+    "loss_drop": 0.8,
+    "metric_min": 0.05
+  },
+  "status": "ok",
+  "reason": "",
+  "start": "2026-12-24 21:10:15",
+  "extra": {
+    "method": "dynscale",
+    "args": {
+      "method": "dynscale",
+      "name": "dynscale_ms_s785",
+      "epochs": 30,
+      "lr": 0.0001,
+      "img": 608,
+      "bs": 2,
+      "accum": 4,
+      "eval_bs": 4,
+      "workers": 4,
+      "pbn_images": 1600,
+      "calib_images": 256,
+      "prune_ratio": 0.3,
+      "rank": 8,
+      "alpha": 16,
+      "base_quant": "int4ch",
+      "ewc_lambda": 0.01,
+      "ewc_images": 256,
+      "lwf_lambda": 1.0,
+      "kd_lambda": 1.0,
+      "buffer": 256,
+      "sizes": "416,512,608"
+    },
+    "params": 14434489,
+    "train_min": 39.3,
+    "sec_per_epoch": 78.5,
+    "map50_by_size": {
+      "416": 0.4739741109403497,
+      "512": 0.5113874241199762,
+      "608": 0.5262626560056589
+    },
+    "peak_vram_gb": 0.84,
+    "gpu": "NVIDIA GeForce RTX 4070 Laptop GPU"
+  },
+  "first10_loss": 6.396915158858367,
+  "last10_loss": 1.0049757485927937,
+  "steps": 61440,
+  "gpu_h": 0.663,
+  "end": "2026-12-24 21:50:00"
+}
