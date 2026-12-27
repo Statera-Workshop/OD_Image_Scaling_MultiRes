@@ -8,7 +8,7 @@ Part of the Physical AI Spider Grid (PAI-SG) Phase 2 series of the Statera Worki
 
 | item | function (Taxonomy v0.8) | learning paradigm | evidence_level | S verdict (seed 777) | value |
 |---|---|---|---|---|---|
-| DynamicModelScaling | M01 perception.detection | supervised | from_scratch | pass | 0.557 mean over 11 seeds (range 0.526 - 0.593) |
+| DynamicModelScaling | M01 perception.detection | supervised | from_scratch | pass | 0.556 mean over 12 seeds (range 0.526 - 0.593) |
 
 ## Method
 
@@ -31,6 +31,7 @@ Paper: Multi-scale training as in Redmon & Farhadi, YOLO9000 (arXiv:1612.08242)
 | dynscale_ms_s785 | 785 | pass | mAP50@608 | 0.526 | 6.397 -> 1.005 | 0.66 | map50_by_size=416:0.474/512:0.511/608:0.526, sec_per_epoch=78.500, peak_vram_gb=0.840, params=14434489 |
 | dynscale_ms_s786 | 786 | pass | mAP50@608 | 0.574 | 6.484 -> 0.937 | 0.66 | map50_by_size=416:0.530/512:0.556/608:0.574, sec_per_epoch=78.400, peak_vram_gb=0.840, params=14434489 |
 | dynscale_ms_s787 | 787 | pass | mAP50@608 | 0.565 | 6.566 -> 0.956 | 0.66 | map50_by_size=416:0.516/512:0.546/608:0.565, sec_per_epoch=78.100, peak_vram_gb=0.840, params=14434489 |
+| dynscale_ms_s788 | 788 | pass | mAP50@608 | 0.546 | 6.783 -> 0.973 | 0.66 | map50_by_size=416:0.502/512:0.541/608:0.546, sec_per_epoch=78.300, peak_vram_gb=0.840, params=14434489 |
 
 Reference - fp32 reference (608 only):
 
@@ -47,6 +48,7 @@ Reference - fp32 reference (608 only):
 | base_fp32_s785 | 785 | pass | mAP50_FL36_36cls | 0.450 | 7.577 -> 1.039 | 0.87 | sec_per_epoch=103.300, peak_vram_gb=0.840, params=14434489 |
 | base_fp32_s786 | 786 | pass | mAP50_FL36_36cls | 0.610 | 7.803 -> 0.861 | 0.86 | sec_per_epoch=102.300, peak_vram_gb=0.840, params=14434489 |
 | base_fp32_s787 | 787 | pass | mAP50_FL36_36cls | 0.588 | 7.635 -> 0.921 | 0.85 | sec_per_epoch=101.900, peak_vram_gb=0.840, params=14434489 |
+| base_fp32_s788 | 788 | pass | mAP50_FL36_36cls | 0.588 | 7.967 -> 0.929 | 0.86 | sec_per_epoch=102.000, peak_vram_gb=0.840, params=14434489 |
 
 S verdict rule: completed; training loss of the last 10 % of the steps <= 0.8 x the first 10 % (1.05 for a fine-tune that starts from a converged model, 0.95-1.0 for adaptation); value >= the job's minimum (stored in `results/<run>/result.json`). `loss.jsonl` holds every step.
 
